@@ -1,0 +1,1 @@
+// Handle product searches, cart updates, and checkout actions.

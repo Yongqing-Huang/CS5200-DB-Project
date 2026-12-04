@@ -1,0 +1,1 @@
+# Backend package for the shopping and inventory system.

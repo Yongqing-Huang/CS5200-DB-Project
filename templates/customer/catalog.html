@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Product Catalog · Grocery Market{% endblock %}
+{% block content %}
+<h1>Product Catalog</h1>
+<p>Shopping as <strong>{{ session.customer_name }}</strong>.</p>
+<form method="post" action="{{ url_for('customer_logout') }}"><button>Sign out</button></form>
+<p>The customer catalog is under development.</p>
+<a href="{{ url_for('home') }}">Return home</a>
+{% endblock %}

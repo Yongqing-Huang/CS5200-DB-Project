@@ -1,0 +1,1 @@
+# Customer API routes for browsing products, managing carts, and placing orders.

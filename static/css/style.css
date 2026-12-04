@@ -1,0 +1,48 @@
+:root {
+    font-family: "DM Sans", -apple-system, sans-serif;
+    color: #213a30;
+    background: #faf9f4;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; }
+.site-header {
+    padding: 1.25rem max(6vw, calc((100vw - 62rem) / 2));
+    border-bottom: 1px solid #d9dfd3;
+}
+.site-header a {
+    display: inline-flex;
+    align-items: center;
+    gap: .65rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+.mark {
+    background: #224d39;
+    color: #fff;
+    border-radius: 50%;
+    padding: .3rem .65rem;
+    font: bold 1.35rem Georgia, serif;
+}
+main { width: min(88%, 62rem); margin: clamp(3rem, 9vw, 7rem) auto; }
+h1, h2 { font-family: Georgia, serif; font-weight: 500; }
+h1 { margin: 0 0 2rem; font-size: clamp(2.4rem, 6vw, 4.4rem); letter-spacing: -.045em; }
+h2 { margin: 0; font-size: clamp(1.8rem, 3vw, 2.4rem); }
+.portals { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+.portal {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: clamp(1.5rem, 4vw, 3rem);
+    border-radius: .75rem;
+    text-decoration: none;
+}
+.customer { color: #fff; background: #234c39; }
+.admin { color: #3d3121; background: #eee4d1; }
+.portal p { max-width: 30ch; margin: .8rem 0 2.5rem; line-height: 1.6; }
+.action { margin-top: auto; font-weight: 650; }
+.portal:hover .action, .portal:focus-visible .action { text-decoration: underline; }
+a:focus-visible { outline: 3px solid #225bc6; outline-offset: 4px; }
+@media (max-width: 42rem) {
+    .portals { grid-template-columns: 1fr; }
+}

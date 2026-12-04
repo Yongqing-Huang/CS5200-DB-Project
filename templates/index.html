@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Choose your portal</h1>
+<nav class="portals" aria-label="Portals">
+    <a class="portal customer" href="{{ url_for('customer_login') }}">
+        <h2>Customer Portal</h2>
+        <p>Browse groceries, build your cart, and track your orders.</p>
+        <span class="action">Select demo customer <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="portal admin" href="{{ url_for('admin_dashboard') }}">
+        <h2>Admin Portal</h2>
+        <p>Receive stock, manage inventory, and fulfill customer orders.</p>
+        <span class="action">Open dashboard <span aria-hidden="true">→</span></span>
+    </a>
+</nav>
+{% endblock %}

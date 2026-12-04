@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Grocery Market{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<header class="site-header">
+    <a href="{{ url_for('home') }}" aria-label="Grocery Market home"><span class="mark" aria-hidden="true">G</span> Grocery Market</a>
+</header>
+<main>{% block content %}{% endblock %}</main>
+</body>
+</html>
